@@ -51,7 +51,7 @@ export default function Hero() {
   const handleDownloadCV = () => {
     const link = document.createElement('a');
     link.href = cvImage;
-    link.download = 'Himanshu-Magotra-CV.png';
+    link.download = 'GouravYadavCV.png';
     link.click();
   };
 
@@ -74,7 +74,7 @@ export default function Hero() {
           <h1 className="text-balance text-4xl font-bold tracking-tight sm:text-5xl lg:text-6xl">
             Hi, I&apos;m{' '}
             <span className="bg-gradient-to-r from-indigo-400 via-sky-300 to-emerald-300 bg-clip-text text-transparent">
-              Himanshu&nbsp;Magotra
+              Gourav&nbsp;Yadav
             </span>
             <span className="block text-2xl font-semibold text-slate-300 sm:text-3xl">
               Aspiring Web Developer | B.Tech CSE (MERN Focus)

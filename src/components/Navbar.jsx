@@ -38,7 +38,7 @@ export default function Navbar({ onToggleTheme, theme }) {
           onClick={() => handleScroll('home')}
         >
           <span className="block bg-gradient-to-r from-indigo-400 via-sky-400 to-emerald-300 bg-clip-text text-transparent">
-            Himanshu&nbsp;Magotra
+            Gourav&nbsp;Yadav
           </span>
           <span className="block text-[11px] font-normal text-slate-400">
             Aspiring Web Developer

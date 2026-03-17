@@ -12,12 +12,11 @@ export default function Training() {
             Training & Courses
           </p>
           <h2 className="text-2xl font-semibold tracking-tight sm:text-3xl">
-            C Programming Training
+            Full Stack Development (MERN Stack) Training
           </h2>
           <p className="mx-auto max-w-2xl text-sm text-slate-300 sm:text-base">
-            Completed foundational training in C programming, covering core concepts
-            such as variables, control structures, functions, arrays, pointers, and
-            problem‑solving using algorithms.
+            Gained practical experience in building full-stack web applications using
+            the MERN stack, focusing on frontend, backend, and database integration.
           </p>
         </div>
 
@@ -25,19 +24,22 @@ export default function Training() {
           <div className="space-y-3 rounded-2xl border border-slate-800 bg-slate-900/70 p-5 shadow-sm shadow-slate-900/70">
             <p className="text-xs font-semibold text-slate-400">Training Title</p>
             <p className="text-sm font-medium text-slate-100">
-              C Programming Training
+              Full Stack Development (MERN Stack) Training
             </p>
             <p className="mt-2 text-sm text-slate-300">
-              Built a strong understanding of procedural programming and memory
-              management, which helps me reason about performance and low‑level
-              details when working with higher‑level languages like C++ and
-              JavaScript.
+              Gained practical experience in building full-stack web applications
+              using the MERN stack, focusing on frontend, backend, and database
+              integration.
             </p>
             <ul className="mt-3 space-y-1 text-xs text-slate-300">
-              <li>• Core C syntax, data types, and operators</li>
-              <li>• Functions, recursion, and modular programming</li>
-              <li>• Arrays, strings, pointers, and dynamic memory</li>
-              <li>• Problem‑solving using structured programming</li>
+              <li>• Developed UI using React (components, hooks, routing)</li>
+              <li>• Built RESTful APIs with Node.js and Express</li>
+              <li>• Implemented JWT-based authentication</li>
+              <li>• Designed MongoDB schemas and performed CRUD operations</li>
+              <li>
+                • Integrated frontend, backend, and database into a working
+                application
+              </li>
             </ul>
           </div>
 
@@ -45,11 +47,11 @@ export default function Training() {
             <figure className="relative w-full max-w-md overflow-hidden rounded-2xl border border-slate-800 bg-slate-900/70 shadow-lg shadow-slate-900/80">
               <img
                 src={trainingPreview}
-                alt="C Programming Training Certificate"
+                alt="Full Stack Development (MERN Stack) Training Certificate"
                 className="h-full w-full object-cover transition duration-500 hover:scale-[1.02]"
               />
               <figcaption className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-slate-950/80 via-slate-950/40 to-transparent px-4 py-3 text-xs font-medium text-slate-100">
-                C Programming Training Certificate
+                Full Stack Development (MERN Stack) Training Certificate
               </figcaption>
             </figure>
           </div>

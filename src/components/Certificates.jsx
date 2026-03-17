@@ -1,26 +1,27 @@
 import { useState } from 'react';
-import fundamentalsImg from '../assets/certificates/fundamentals-of-network-communication.png';
-import computationalImg from '../assets/certificates/computational-theory.png';
-import peerToPeerImg from '../assets/certificates/peer-to-peer-lan.png';
+import fundamentalsImg from '../assets/certificates/bits.png';
+import computationalImg from '../assets/certificates/nptel.png';
+import peerToPeerImg from '../assets/certificates/network.png';
 
 const certificates = [
+ 
   {
     id: 2,
-    name: 'Fundamentals of Network Communication',
-    organization: 'University of Colorado (Coursera)',
-    file: fundamentalsImg,
-  },
-  {
-    id: 3,
-    name: 'Computational Theory: Language Principle & Finite Automata Theory',
-    organization: 'Infosys',
+    name: 'Cloud Computing',
+    organization: 'NPTEL | April 2025',
     file: computationalImg,
   },
   {
-    id: 4,
-    name: 'Peer-to-Peer Protocols and Local Area Networks',
-    organization: 'University of Colorado (Coursera)',
+    id: 3,
+    name: 'Fundamentals of Network Communication',
+    organization: 'Coursera | September 2024',
     file: peerToPeerImg,
+  },
+  {
+    id: 4,
+    name: 'The Bits and Bytes of Computer Networking',
+    organization: 'Coursera | September 2024',
+    file: fundamentalsImg,
   },
 ];
 

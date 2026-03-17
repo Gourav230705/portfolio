@@ -55,9 +55,9 @@ export default function Contact() {
                 name="email"
                 type="email"
                 required
-                defaultValue="himanshumagotra2006@gmail.com"
+                defaultValue="gouravsatoriya2005@gmail.com"
                 className="mt-1 w-full rounded-lg border border-slate-700 bg-slate-950/80 px-3 py-2 text-sm text-slate-100 outline-none ring-0 transition focus:border-indigo-500 focus:ring-1 focus:ring-indigo-500"
-                placeholder="himanshumagotra2006@gmail.com"
+                placeholder="gouravsatoriya2005@gmail.com"
               />
             </div>
             <div>
@@ -82,15 +82,12 @@ export default function Contact() {
             >
               Let&apos;s Connect
             </button>
-            <p className="text-[11px] text-slate-400">
-              This is a static form by default. You can later connect it to a
-              backend or form service.
-            </p>
+           
           </form>
 
           <div className="mt-4 flex flex-wrap justify-center gap-2 text-xs">
             <a
-              href="https://www.linkedin.com/in/himanshu2006/"
+              href="https://www.linkedin.com/in/gourav005/"
               target="_blank"
               rel="noreferrer"
               className="inline-flex items-center gap-2 rounded-full border border-slate-700 bg-slate-950/80 px-4 py-2 text-slate-100 transition hover:-translate-y-0.5 hover:border-indigo-500 hover:shadow-lg hover:shadow-indigo-500/30"
@@ -98,7 +95,7 @@ export default function Contact() {
               LinkedIn
             </a>
             <a
-              href="https://github.com/Himanshumagotra"
+              href="https://github.com/Gourav230705"
               target="_blank"
               rel="noreferrer"
               className="inline-flex items-center gap-2 rounded-full border border-slate-700 bg-slate-950/80 px-4 py-2 text-slate-100 transition hover:-translate-y-0.5 hover:border-indigo-500 hover:shadow-lg hover:shadow-indigo-500/30"

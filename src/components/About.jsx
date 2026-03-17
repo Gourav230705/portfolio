@@ -33,7 +33,7 @@ export default function About() {
               <p className="mt-1 text-sm font-medium text-slate-100">
                 Lovely Professional University
               </p>
-              <p className="mt-1 text-xs text-slate-400">CGPA: 7.5</p>
+              <p className="mt-1 text-xs text-slate-400">CGPA: 8.07</p>
             </div>
             <div className="rounded-2xl border border-slate-800 bg-slate-900/70 p-4 shadow-sm shadow-slate-900/60">
               <p className="text-xs font-semibold text-slate-400">Degree</p>

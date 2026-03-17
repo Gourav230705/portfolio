@@ -1,57 +1,54 @@
 import { useMemo, useState } from 'react';
 
-import alumniImg from '../assets/images/projects/alumni.png';
-import marketingImg from '../assets/images/projects/marketing.svg';
-import affirmationImg from '../assets/images/projects/affirmation.svg';
-import cpuImg from '../assets/images/projects/cpu.svg';
+import expenseImg from '../assets/images/projects/expense.png';
+import stockImg from '../assets/images/projects/stmg.jpeg';
+import startupImg from '../assets/images/projects/startup.jpeg';
+
+const githubProfileLink = 'https://github.com/Gourav230705';
 
 const allProjects = [
   {
     id: 1,
-    title: 'Alumni Management System',
-    short: 'Full‑stack alumni portal',
+    title: 'iExpenseTracker – Expense Tracking System',
+    short: 'Expense tracking application',
     description:
-      'A full‑stack Alumni Management System to handle registrations, authentication, data retrieval, and rich alumni profiles with a Tailwind‑styled UI.',
-    tech: ['HTML', 'Tailwind CSS', 'JavaScript', 'PHP', 'MySQL'],
+      'A full-stack expense tracking application that helps users manage daily spending with secure authentication and an intuitive dashboard.',
+    tech: [
+      'React',
+      'Node.js',
+      'Express',
+      'MongoDB',
+      'Redux',
+      'JWT',
+      'Tailwind CSS',
+    ],
     type: 'fullstack',
-    github: 'https://github.com/Himanshumagotra/alumni-management-system',
-    image: alumniImg,
+    github: githubProfileLink,
+    image: expenseImg,
     demo: null,
   },
   {
     id: 2,
-    title: 'Marketing E‑Portal',
-    short: 'MERN marketing platform',
+    title: 'STMG – Stock Management System',
+    short: 'Inventory & billing platform',
     description:
-      'A MERN stack marketing portal with user and admin dashboards, JWT‑based authentication, and campaign management with analytics for clicks and impressions.',
-    tech: ['React', 'Node.js', 'Express', 'MongoDB', 'JWT'],
+      'A centralized inventory management system designed to streamline multi-branch stock handling, billing, and supplier tracking.',
+    tech: ['PHP', 'MySQL', 'JavaScript', 'jQuery', 'AJAX', 'HTML', 'CSS'],
     type: 'fullstack',
-    github: 'https://github.com/Himanshumagotra/marketing-portal',
-    image: marketingImg,
+    github: githubProfileLink,
+    image: stockImg,
     demo: null,
   },
   {
     id: 3,
-    title: 'Affirmation Bot',
-    short: 'Positive affirmation web app',
+    title: 'StartupMarket',
+    short: 'Startup marketplace web app',
     description:
-      'An interactive web app that serves positive affirmations with category filters, dynamic themes, favorites, and custom messages powered by Python and Tailwind.',
-    tech: ['Python', 'Flask', 'HTML', 'Tailwind CSS'],
-    type: 'frontend',
-    github: 'https://github.com/Himanshumagotra/Affirmationbot',
-    image: affirmationImg,
-    demo: null,
-  },
-  {
-    id: 4,
-    title: 'CPU Scheduler Simulator',
-    short: 'OS scheduling visualizer',
-    description:
-      'A Python‑based CPU scheduling simulator that visualizes algorithms like FCFS, SJF, Priority, Round Robin, and AI‑assisted scheduling using interactive charts.',
-    tech: ['Python', 'Tkinter', 'Matplotlib', 'NumPy'],
-    type: 'backend',
-    github: 'https://github.com/Himanshumagotra/CPU-SCHEDULAR',
-    image: cpuImg,
+      'A web application where startup founders can list their startups and products, and customers or investors can browse, purchase products, and connect with startups.',
+    tech: ['MongoDB', 'Express', 'React', 'Nodejs'],
+    type: 'fullstack',
+    github: githubProfileLink,
+    image: startupImg,
     demo: null,
   },
 ];
@@ -158,12 +155,19 @@ export default function Projects() {
                   </div>
                   <div className="mt-auto flex gap-2">
                     <a
-                      href={project.github}
+                      href={project.github ?? githubProfileLink}
                       target="_blank"
                       rel="noreferrer"
-                      className="inline-flex flex-1 items-center justify-center gap-1 rounded-full border border-slate-700 bg-slate-950/70 px-3 py-1.5 text-xs font-medium text-slate-100 transition hover:border-indigo-500/80"
+                      aria-label="GitHub"
+                      className="inline-flex flex-1 items-center justify-center rounded-full border border-slate-700 bg-slate-950/70 px-3 py-1.5 text-xs font-medium text-slate-100 transition hover:border-indigo-500/80"
                     >
-                      GitHub
+                      <svg
+                        viewBox="0 0 24 24"
+                        aria-hidden="true"
+                        className="h-4 w-4 fill-current"
+                      >
+                        <path d="M12 2C6.477 2 2 6.58 2 12.235c0 4.52 2.865 8.355 6.839 9.708.5.096.682-.22.682-.49 0-.245-.009-.894-.014-1.755-2.782.62-3.369-1.372-3.369-1.372-.455-1.183-1.11-1.497-1.11-1.497-.908-.637.069-.624.069-.624 1.004.073 1.532 1.057 1.532 1.057.892 1.56 2.341 1.11 2.91.848.092-.665.349-1.11.635-1.365-2.22-.261-4.555-1.14-4.555-5.073 0-1.121.39-2.038 1.03-2.756-.103-.261-.446-1.312.098-2.735 0 0 .84-.275 2.75 1.053A9.29 9.29 0 0 1 12 6.844c.85.004 1.705.12 2.504.352 1.909-1.328 2.748-1.053 2.748-1.053.545 1.423.202 2.474.1 2.735.64.718 1.028 1.635 1.028 2.756 0 3.944-2.339 4.808-4.566 5.064.359.315.679.936.679 1.887 0 1.363-.013 2.46-.013 2.795 0 .273.18.592.688.489C19.138 20.586 22 16.753 22 12.235 22 6.58 17.523 2 12 2z" />
+                      </svg>
                     </a>
                     {project.demo ? (
                       <a
